@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#07192d"/>
+    <stop offset="55%" stop-color="#123e6d"/>
+    <stop offset="100%" stop-color="#2f82ff"/>
+  </linearGradient>
+  <radialGradient id="r" cx="75%" cy="20%" r="70%">
+    <stop offset="0%" stop-color="#5bc0ff" stop-opacity=".45"/>
+    <stop offset="100%" stop-color="#5bc0ff" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+<rect width="1200" height="900" fill="url(#r)"/>
+<g fill="none" stroke="#9ed8ff" stroke-opacity=".16">
+  <circle cx="210" cy="190" r="90" stroke-width="4"/>
+  <circle cx="950" cy="660" r="145" stroke-width="4"/>
+  <path d="M0 710 C240 520 380 820 610 640 S970 390 1200 560" stroke-width="3"/>
+  <path d="M0 230 C220 410 400 120 610 270 S900 460 1200 190" stroke-width="3"/>
+</g>
+<g transform="translate(600 390)">
+  <circle r="92" fill="#ffffff" fill-opacity=".10" stroke="#ffffff" stroke-opacity=".38" stroke-width="4"/>
+  <path d="M-28 0h56M0-28v56" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+</g>
+<text x="600" y="555" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="3">ACADEMIC JOURNEY</text>
+<text x="600" y="605" fill="#c8e5ff" font-family="Arial, sans-serif" font-size="22" text-anchor="middle">Add another important professional moment</text>
+<text x="600" y="785" fill="#9ed8ff" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" letter-spacing="2">SUBRATA BARMAN • ACADEMIC GALLERY</text>
+</svg>
