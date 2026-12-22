@@ -1,4 +1,4 @@
-# Subrata Barman Academic Website
+# Academic Website
 
 This website package contains the user-provided portrait and CV, academic profile sections, 13 journal publications, 6 conference publications, patents, experience, skills and direct links to Google Scholar, ORCID, LinkedIn and ResearchGate.
 
